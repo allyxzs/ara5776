@@ -1,0 +1,7 @@
+name: ara5776
+version: 1.0.0
+description: ARA 5776 Organizer Paper Preservation memory agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
